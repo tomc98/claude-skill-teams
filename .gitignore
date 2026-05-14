@@ -1,0 +1,19 @@
+# Environment
+.env
+.env.local
+.env.*
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
+
+# Python (if any helper scripts are added later)
+__pycache__/
+*.pyc
